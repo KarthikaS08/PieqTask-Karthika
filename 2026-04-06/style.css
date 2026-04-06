@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #c3ecf7, #f5d0fe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Parent layout (VERTICAL CENTER) */
+.parent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Card common style */
+.container,
+.todo-container,
+.form-container {
+    width: 320px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.container:hover,
+.todo-container:hover,
+.form-container:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+.container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 15px 0;
+    object-fit: cover;
+    border: 3px solid #6c63ff;
+}
+
+/* Text */
+h1 {
+    color: #333;
+}
+
+p {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* List */
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul li {
+    background: #f1f1f1;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 8px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6c63ff;
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4b47c7;
+}
+
+/* Error message */
+#errorMsg {
+    color: red;
+    margin-top: 10px;
+}

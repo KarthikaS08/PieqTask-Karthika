@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile + To-Do + Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="parent">
+
+    <!-- Profile Card -->
+    <section class="container">
+        <h1>Karthika Selvakumar</h1>
+        <img src="../6099 (1).jpg" alt="Profile Photo">
+
+        <p>
+            I am Karthika S, a Computer Science and Engineering student at Mahendra College of Engineering.
+            I am currently pursuing a Full Stack Development Internship at PieQ Technologies,
+            gaining hands-on experience in building web applications.
+        </p>
+
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Listening to Music</li>
+            <li>Dancing</li>
+            <li>Listening to stories</li>
+            <li>Watching web series</li>
+        </ul>
+
+        <button id="colorBtn">Change Colour</button>
+    </section>
+
+    <!-- To-Do Card -->
+    <div class="todo-container">
+        <h2>To-Do List</h2>
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addBtn">Add Item</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="form-container">
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+            <button type="submit">Submit</button>
+        </form>
+        <p id="errorMsg"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
